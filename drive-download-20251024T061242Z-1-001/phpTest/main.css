@@ -1,0 +1,95 @@
+전체 배경
+body {
+  margin: 0;
+  font-family: 'Noto Sans KR', sans-serif;
+  background: linear-gradient(to right, #c2e9fb, #a1c4fd);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* 외부 박스 */
+.outer__box {
+  background-color: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  width: 90%;
+  max-width: 400px;
+}
+
+/* 타이틀 */
+.wrapper__head {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #333;
+}
+
+/* 라벨 공통 */
+#input__label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* 입력 필드 공통 */
+.email__input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border 0.3s;
+}
+
+.email__input:focus {
+  border-color: #7eb6f3;
+  outline: none;
+}
+
+/* 셀렉트 */
+select[name="sel"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+/* 성별 라디오 버튼 */
+.wrapper__gender {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.gender__radio {
+  font-size: 14px;
+  color: #555;
+}
+
+/* 가입 버튼 */
+.join__button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #4d9bf3;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.join__button:hover {
+  background-color: #357ae8;
+}

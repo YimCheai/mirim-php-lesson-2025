@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="post" action="re_input.php">
+        숫자를 입력하세요<input type="text" name="num"/><br/>
+        <button type="submit">입력완료</button>
+    </form>
+    <hr/>
+
+    <h1>좋아하는 야구팀을 선택하세요</h1>
+    <form method="post" action="re_check.php">
+    <input type="checkbox" name="chk[]" value="samsung1">삼성
+    <input type="checkbox" name="chk[]" value="lions1">삼성
+    <input type="checkbox" name="chk[]" value="samsung2">samsung
+    <input type="checkbox" name="chk[]" value="lions2">lions
+    <button type="submit">선택완료</button>
+    </form>
+    
+    <h1>좋아하는 야구팀을 선택하세요</h1>
+    <form method="post" action="re_radio.php">
+    <input type="radio" name="gender" value="male">남성
+    <input type="radio" name="gender" value="female">여성
+    <button type="submit">선택완료</button>
+    </form>
+    
+    <h1>가고싶은 나라를 선택하세요</h1>
+    <form method="post" action="re_sel.php">
+        <select name="sel">
+            <option value="1">도쿄</option>
+            <option value="2">나라</option>
+            <option value="3">오사카</option>
+            <option value="4">후쿠오카</option>
+        </select>
+        <button type="submit">선택완료</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./login.css">
+</head>
+<body>
+    <h2>회원가입</h2>
+    <div class="maincontainer">
+        <form method="post" action="login.php">
+            <a>아이디</a> <input type="text" name="userId" class="inputBox"> <button type="submit">중복확인</button>
+            <br>
+            <a>비밀번호</a> <input type="password" name="userPasswd" class="inputBox"> *비밀번호를 다시 입력 해주세요.
+            <br>
+            <a>비밀번호 확인</a> <input type="password" name="userPasswdCheck" class="inputBox">
+            <br>
+            <a>성명</a> <input type="text" name="name" class="inputBox">
+            <br>
+            <a>성별</a> 
+            <input type="radio" name="gender" id="gender" value="male">
+            <label for="gender">남성</label>
+            <input type="radio" name="gender" id="gender" value="female">
+            <label for="gender">여성</label>
+            <br>
+            <a>이메일</a> <input type="email" name="firstMail" class="inputBoxM">@<input type="email" name="lastMail" class="inputBoxM"> 
+            <select name="domains" id="domain">
+                <option value="Null">직접입력</option>
+                <option value=".com">.com</option>
+                <option value=".net">.net</option>
+                <option value=".org">.org</option>
+            </select>
+            <br>
+            <a>주소</a> <input type="text" name="address" class="inputBox"> <button type="submit">주소찾기</button> 
+            <br>
+            <a>상세주소</a> <input type="text" name="detailAddress" class="inputBox">
+            <br>
+            <div>
+                <a>휴대폰</a> 
+                <input type="radio" name="phoneNumber" value="skt">
+                <label for="phone">SKT</label>
+                <input type="radio" name="phoneNumber" id="phone">
+                <label for="phone">KT</label>
+                <input type="radio" name="phoneNumber" id="phone">
+                <label for="phone">LGU+</label>
+                <br>
+                <select name="phone" id="phoneNumber">
+                    <option value="010">010</option>
+                    <option value="011">011</option>
+                </select>
+                - <input type="tel" maxlength="4" name="firstTel" class="inputBoxM"> - <input type="tel" maxlength="4" name="lastTel" class="inputBoxM">
+            </div>
+            <a>관심</a> 
+            <input type="checkbox" name="car[]" value="c1">
+            <label for="수입차">수입차</label>
+            <input type="checkbox" name="car[]" value="c2">
+            <label for="국산차">국산산차</label>
+            <input type="checkbox" name="car[]" value="c3">
+            <label for="SUV">SUV</label>
+            <input type="checkbox" name="car[]">
+            <label for="경차">경차</label>
+            <input type="checkbox" name="car[]">
+            <label for="LPG">LPG</label>
+            <br>
+            <a>자기소개</a> <textarea name="introduce" rows="10" cols="50" class="textBox"></textarea>
+    </div>
+    <div class="submitButton">
+        <button type="submit">가입하기</button>
+        <button type="submit ">다시입력</button>
+    </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/join.css" />
+    <script src="blank.js"></script>
+    <title>회원가입</title>
+</head>
+
+<body>
+    
+        <div id="board_wrap" class="wrap">
+            <form method="post" action="join.php" onsubmit="return ch_blank()">
+                <table style="padding-top:50px" align=center width=auto border=0 cellpadding=2>
+                    <tr>
+                        <td>
+                            <p><b>회원가입</b></p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <table class="table2">
+                                <tr>
+                                    <td>이메일</td>
+                                    <td><input type="text" name="email" ></td>
+                                </tr>
+                               <tr>
+                                    <td>이름</td>
+                                    <td><input type="text" name="name" ></td>
+                                </tr>
+                                <tr>
+                                    <td>비밀번호</td>
+                                    <td><input type="text" name="passwd" ></td>
+                                </tr>
+                                <tr>
+                                    <td>지역</td>
+                                    <td><select name="region">
+                                        <option value="seoul">서울</option>
+                                        <option value="busan">부산</option>
+                                        <option value="daegu">대구</option>
+                                    </select></td>
+                                </tr>
+                                <tr>
+                                    <td>성별</td>
+                                    <td><input type="radio" value="male" name="gender" style="width:10px; height:10px">남성
+                                    <input type="radio" value="female" name="gender" style="width:10px; height:10px">여성</td>
+                                </tr>
+                            </table>
+                       
+                            <p><input type="submit" value="가입완료" class="form_btn"></p>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+</body>
+</html>

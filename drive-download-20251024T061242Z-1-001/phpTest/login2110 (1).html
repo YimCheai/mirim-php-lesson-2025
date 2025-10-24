@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>회원가입</title>
+    <style>
+        body {
+             background: #b7dc9d;
+             }
+        .container {
+            background: #c6e4c3;
+            width: 500px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        h2 {
+             text-align: center; 
+            }
+        label { 
+            display: inline-block; width: 90px; vertical-align: top; 
+        }
+        .row {
+             margin-bottom: 12px; 
+        }
+        textarea { 
+            width: 300px; height: 80px; 
+        }
+        .btns { 
+            text-align: center; margin-top: 15px; 
+        }
+    </style>
+</head>
+<body>
+     <h2>회원가입</h2>
+    <div class="container">
+       
+        <form>
+            <div class="row">
+                <label for="userid">아이디</label>
+                <input type="text" id="userid" name="userid">
+                <button type="button">중복확인</button>
+            </div>
+            <div class="row">
+                <label for="password">비밀번호</label>
+                <input type="password" id="password" name="password">
+                <span style="font-size:12px;">*비밀번호를 다시 입력 해주세요.</span>
+            </div>
+            <div class="row">
+                <label for="password2">비밀번호 확인</label>
+                <input type="password" id="password2" name="password2">
+            </div>
+            <div class="row">
+                <label for="name">성명</label>
+                <input type="text" id="name" name="name">
+            </div>
+            <div class="row">
+                <label>성별</label>
+                <input type="radio" id="male" name="gender" value="남자">
+                <label for="male" style="width:auto;">남자</label>
+                <input type="radio" id="female" name="gender" value="여자">
+                <label for="female" style="width:auto;">여자</label>
+            </div>
+            <div class="row">
+                <label for="email1">이메일</label>
+                <input type="text" id="email1" name="email1" style="width:80px;"> @
+                <input type="text" id="email2" name="email2" style="width:80px;">
+                <select name="email_select">
+                    <option>직접입력</option>
+                    <option>naver.com</option>
+                    <option>gmail.com</option>
+                    <option>daum.net</option>
+                </select>
+            </div>
+            <div class="row">
+                <label for="addr">주소</label>
+                <input type="text" id="addr" name="addr">
+                <button type="button">주소찾기</button>
+            </div>
+            <div class="row">
+                <label for="addr2">상세주소</label>
+                <input type="text" id="addr2" name="addr2">
+            </div>
+            <div class="row">
+                <label>휴대폰</label>
+                <input type="radio" id="skt" name="carrier" value="SKT">
+                <label for="skt" style="width:auto;">SKT</label>
+                <input type="radio" id="kt" name="carrier" value="KT">
+                <label for="kt" style="width:auto;">KT</label>
+                <input type="radio" id="lg" name="carrier" value="LGU+">
+                <label for="lg" style="width:auto;">LGU+</label>
+                <br>
+                <select name="phone1" style="width:60px;">
+                    <option>010</option>
+                    <option>011</option>
+                    <option>016</option>
+                </select>
+                -
+                <input type="text" name="phone2" style="width:60px;">
+                -
+                <input type="text" name="phone3" style="width:60px;">
+            </div>
+            <div class="row">
+                <label>관심</label>
+                <input type="checkbox" id="imported" name="interest" value="수입차">
+                <label for="imported" style="width:auto;">수입차</label>
+                <input type="checkbox" id="domestic" name="interest" value="국산차">
+                <label for="domestic" style="width:auto;">국산차</label>
+                <input type="checkbox" id="suv" name="interest" value="SUV">
+                <label for="suv" style="width:auto;">SUV</label>
+                <input type="checkbox" id="sedan" name="interest" value="경차">
+                <label for="sedan" style="width:auto;">경차</label>
+                <input type="checkbox" id="lpg" name="interest" value="LPG">
+                <label for="lpg" style="width:auto;">LPG</label>
+            </div>
+            <div class="row">
+                <label for="intro">자기소개</label>
+                <textarea id="intro" name="intro"></textarea>
+            </div>
+            <div class="btns">
+                <button type="submit">가입하기</button>
+                <button type="reset">다시입력</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
